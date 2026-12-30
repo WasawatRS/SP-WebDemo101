@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-noto-thai), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-kanit), var(--font-noto-thai), ui-sans-serif, sans-serif;
+}
+
+@theme {
+  --color-navy-50: #f1f5fb;
+  --color-navy-100: #dce7f5;
+  --color-navy-200: #b9cfe9;
+  --color-navy-300: #8bb0d8;
+  --color-navy-400: #5a8bc2;
+  --color-navy-500: #356ba8;
+  --color-navy-600: #22548d;
+  --color-navy-700: #173f70;
+  --color-navy-800: #0f2d54;
+  --color-navy-900: #0a1f3d;
+  --color-navy-950: #05132a;
+
+  --color-aqua-50: #ecfdfb;
+  --color-aqua-100: #cff9f5;
+  --color-aqua-200: #9ff2ec;
+  --color-aqua-300: #63e4df;
+  --color-aqua-400: #2fcfcb;
+  --color-aqua-500: #14b3b0;
+  --color-aqua-600: #0c8f8e;
+  --color-aqua-700: #0e7272;
+  --color-aqua-800: #115b5c;
+  --color-aqua-900: #124b4c;
+
+  --color-accent: #f5c518;
+  --color-accent-soft: #fde68a;
+  --color-accent-strong: #d9a400;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-navy-900 antialiased;
+  }
+
+  ::selection {
+    @apply bg-accent text-navy-950;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-pad {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] text-aqua-700 uppercase;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-semibold transition-colors duration-200;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-navy-950 hover:bg-accent-strong;
+  }
+
+  .btn-navy {
+    @apply bg-navy-800 text-white hover:bg-navy-700;
+  }
+
+  .btn-outline {
+    @apply border border-navy-200 text-navy-800 hover:border-navy-700 hover:bg-navy-50;
+  }
+
+  .btn-outline-light {
+    @apply border border-white/30 text-white hover:border-accent hover:text-accent;
+  }
+
+  .card {
+    @apply rounded-2xl border border-navy-100 bg-white shadow-[0_18px_50px_-32px_rgba(10,31,61,0.45)];
+  }
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="'Kanit','Noto Sans Thai','Tahoma',sans-serif">
+
+  <defs>
+    <linearGradient id="bg-s1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a33"/>
+      <stop offset="0.55" stop-color="#12325c"/>
+      <stop offset="1" stop-color="#06182e"/>
+    </linearGradient>
+    <radialGradient id="glow-s1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2fcfcb" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2fcfcb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stripe-s1" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="11" height="30" fill="#ffffff"/>
+    </pattern>
+    <pattern id="hazard-s1" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="56" height="56" fill="#f5c518"/>
+      <rect width="28" height="56" fill="#071a33"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg-s1)"/>
+  <rect width="1600" height="1000" fill="url(#stripe-s1)" opacity="0.045"/>
+  <circle cx="1320" cy="170" r="480" fill="url(#glow-s1)"/>
+  <circle cx="140" cy="960" r="360" fill="url(#glow-s1)" opacity="0.5"/>
+  <g transform="translate(1010 230) scale(2.35)" fill="none" stroke="#2fcfcb" stroke-opacity="0.22" stroke-width="5" stroke-linejoin="round">
+    <path d="M100 12 L172 38 V98 C172 142 142 170 100 188 C58 170 28 142 28 98 V38 Z"/>
+    <path d="M100 44 L148 62 V98 C148 128 130 148 100 160 C70 148 52 128 52 98 V62 Z" stroke-opacity="0.18"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="5" stroke-linecap="round">
+    <path d="M72 132 V84 H120"/><path d="M1528 132 V84 H1480"/>
+    <path d="M72 868 V916 H120"/><path d="M1528 868 V916 H1480"/>
+  </g>
+  <g>
+    <rect x="132" y="118" width="332" height="54" rx="27" fill="#f5c518"/>
+    <circle cx="164" cy="145" r="7" fill="#071a33"/>
+    <text x="182" y="154" font-size="26" font-weight="600" fill="#07182f">ภาพจำลอง · MOCKUP</text>
+  </g>
+  <g>
+    <rect x="132" y="504" width="418" height="50" rx="25" fill="#14b5ad" fill-opacity="0.2" stroke="#2fcfcb" stroke-opacity="0.7"/>
+    <text x="156" y="539" font-size="27" font-weight="500" fill="#8ff0ec">พื้นที่ที่พักอาศัย</text>
+  </g>
+  <text x="132" y="620" font-size="68" font-weight="700" fill="#ffffff">ลงพื้นที่สำรวจอาคาร</text>
+  <text x="134" y="692" font-size="31" font-weight="300" fill="#c4d5e8">ปฐมทิพย์ อพาร์ตเม้นต์</text>
+  <g>
+    <text x="134" y="888" font-size="26" fill="#a9bcd2">ภาพจำลองเพื่อการนำเสนอผลงาน</text>
+  </g>
+  <text x="1524" y="930" text-anchor="end" font-size="24" letter-spacing="3" fill="#ffffff" fill-opacity="0.55">SECURITY SP 2569 CO., LTD.</text>
+  <rect x="0" y="974" width="1600" height="26" fill="url(#hazard-s1)" opacity="0.9"/>
+</svg>
